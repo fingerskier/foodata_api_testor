@@ -1,4 +1,4 @@
-import {createContext, useContext, useState} from 'react'
+import {createContext, useContext} from 'react'
 import useLocalStorage from './../hook/useLocalStorage'
 
 
@@ -19,7 +19,7 @@ export default function FoodContextProvider({children}) {
     setFeedings([
       ...feedings, 
     {
-      id: food.id,
+      id: food.fdcId,
       grams: grams,
     }])
     

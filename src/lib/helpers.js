@@ -1,6 +1,8 @@
 export function weightToGrams(value, unit) {
   let grams;
   switch(unit.toLowerCase()) {
+    case 'g':
+      return Number(value);
     case 'kg':
       grams = value * 1000;
       break;
